@@ -1,4 +1,4 @@
-# Graph-Image DDI（To appear soon）
+# SGI-DDI（To appear soon）
 
 ## Requirements
 
